@@ -1,4 +1,3 @@
-# Features
 
 - Modern UI with ttkbootstrap (Superhero theme)
 - Generate, load, and export OpenPGP key pairs
